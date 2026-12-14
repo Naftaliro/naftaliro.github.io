@@ -13,6 +13,7 @@ no framework, no build step. same catppuccin setup as [3hz.dev](https://3hz.dev)
 | `assets/js/main.js` | flavor switcher, the wallpaper, the % in the post title bar, the content warning |
 | `feed.xml` | rss (atom) for the posts |
 | `404.html` | for links that go nowhere |
+| `_tools/og.py` | redraws `assets/img/og.png`, the card that shows when a link is shared (`pip3 install pillow fonttools brotli`, run from the repo root) |
 
 ## adding a post
 
